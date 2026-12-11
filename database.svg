@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="360" fill="#ffffff"/>
+<rect x="20" y="20" width="270" height="274" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="36" y="48" font-size="16" font-weight="700" fill="#3730a3">users</text>
+<line x1="20" y1="60" x2="290" y2="60" stroke="#4f46e5" stroke-opacity="0.4"/>
+<text x="36" y="82" font-size="13" fill="#1e293b">studentId (unique)</text>
+<text x="36" y="104" font-size="13" fill="#1e293b">name</text>
+<text x="36" y="126" font-size="13" fill="#1e293b">email</text>
+<text x="36" y="148" font-size="13" fill="#1e293b">department</text>
+<text x="36" y="170" font-size="13" fill="#1e293b">academicYear</text>
+<text x="36" y="192" font-size="13" fill="#1e293b">passwordHash (bcrypt)</text>
+<text x="36" y="214" font-size="13" fill="#1e293b">role: student | admin</text>
+<text x="36" y="236" font-size="13" fill="#1e293b">faceEnrolled</text>
+<text x="36" y="258" font-size="13" fill="#1e293b">faceDescriptor [128 numbers]</text>
+<text x="36" y="280" font-size="13" fill="#1e293b">faceVerifiedAt</text>
+<rect x="610" y="20" width="270" height="208" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="626" y="48" font-size="16" font-weight="700" fill="#065f46">elections</text>
+<line x1="610" y1="60" x2="880" y2="60" stroke="#059669" stroke-opacity="0.4"/>
+<text x="626" y="82" font-size="13" fill="#1e293b">num</text>
+<text x="626" y="104" font-size="13" fill="#1e293b">title</text>
+<text x="626" y="126" font-size="13" fill="#1e293b">post (position)</text>
+<text x="626" y="148" font-size="13" fill="#1e293b">startDate, endDate</text>
+<text x="626" y="170" font-size="13" fill="#1e293b">resultsAt (release time)</text>
+<text x="626" y="192" font-size="13" fill="#1e293b">open</text>
+<text x="626" y="214" font-size="13" fill="#1e293b">candidates [ name, votes ]</text>
+<rect x="320" y="20" width="250" height="120" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="336" y="48" font-size="16" font-weight="700" fill="#9a3412">ballots</text>
+<line x1="320" y1="60" x2="570" y2="60" stroke="#ea580c" stroke-opacity="0.4"/>
+<text x="336" y="82" font-size="13" fill="#1e293b">userId</text>
+<text x="336" y="104" font-size="13" fill="#1e293b">electionNum</text>
+<text x="336" y="126" font-size="13" fill="#1e293b">unique pair = one vote</text>
+<rect x="320" y="200" width="250" height="98" rx="12" fill="#fdf2f8" stroke="#db2777" stroke-width="1.5"/>
+<text x="336" y="228" font-size="16" font-weight="700" fill="#9d174d">faceattempts</text>
+<line x1="320" y1="240" x2="570" y2="240" stroke="#db2777" stroke-opacity="0.4"/>
+<text x="336" y="262" font-size="13" fill="#1e293b">userId</text>
+<text x="336" y="284" font-size="13" fill="#1e293b">success: true | false</text>
+<g stroke="#475569" stroke-width="1.8" fill="none"><line x1="320" y1="70" x2="290" y2="70"/><line x1="570" y1="70" x2="610" y2="70"/><line x1="320" y1="232" x2="290" y2="232"/></g>
+<text x="305" y="62" text-anchor="middle" font-size="10" fill="#475569">who</text><text x="590" y="62" text-anchor="middle" font-size="10" fill="#475569">which</text><text x="305" y="224" text-anchor="middle" font-size="10" fill="#475569">who</text>
+</svg>
